@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christening Invitation</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Dancing+Script:wght@500&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+<style>
+  /* Mga kulay: dito mo lang palitan */
+  :root {
+    --pink:#E66386; 
+    --pink-dark:#C24A6B;   
+    --soft:#FCE4EC;        
+    --ink:#5B3A47;       
+    --line:#F5C6D6; 
+    --bear: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg opacity='.5'%3E%3Ccircle cx='42' cy='40' r='10' fill='%23E0A98F'/%3E%3Ccircle cx='78' cy='40' r='10' fill='%23E0A98F'/%3E%3Ccircle cx='42' cy='40' r='5' fill='%23F4C9D6'/%3E%3Ccircle cx='78' cy='40' r='5' fill='%23F4C9D6'/%3E%3Ccircle cx='60' cy='58' r='23' fill='%23E0A98F'/%3E%3Cellipse cx='60' cy='67' rx='11' ry='8.5' fill='%23F7E1D2'/%3E%3Ccircle cx='51' cy='54' r='2.4' fill='%235B3A47'/%3E%3Ccircle cx='69' cy='54' r='2.4' fill='%235B3A47'/%3E%3Cellipse cx='60' cy='62.5' rx='3.6' ry='2.6' fill='%235B3A47'/%3E%3Cpath d='M60 65v3M55.5 69q4.5 3.5 9 0' stroke='%235B3A47' stroke-width='1.4' fill='none' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E");      
+    --bear2: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 90'%3E%3Ccircle cx='22' cy='24' r='12' fill='%23E0A98F'/%3E%3Ccircle cx='68' cy='24' r='12' fill='%23E0A98F'/%3E%3Ccircle cx='22' cy='24' r='6' fill='%23F4C9D6'/%3E%3Ccircle cx='68' cy='24' r='6' fill='%23F4C9D6'/%3E%3Ccircle cx='45' cy='50' r='30' fill='%23E0A98F'/%3E%3Cellipse cx='45' cy='60' rx='14' ry='11' fill='%23F7E1D2'/%3E%3Ccircle cx='35' cy='46' r='3' fill='%235B3A47'/%3E%3Ccircle cx='55' cy='46' r='3' fill='%235B3A47'/%3E%3Ccircle cx='28' cy='56' r='4' fill='%23F4A9BE' opacity='.6'/%3E%3Ccircle cx='62' cy='56' r='4' fill='%23F4A9BE' opacity='.6'/%3E%3Cellipse cx='45' cy='55' rx='4.5' ry='3.2' fill='%235B3A47'/%3E%3Cpath d='M45 58v4M39 63q6 5 12 0' stroke='%235B3A47' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3Cpolygon points='70,10 58,3 58,17' fill='%23E66386'/%3E%3Cpolygon points='70,10 82,3 82,17' fill='%23E66386'/%3E%3Ccircle cx='70' cy='10' r='3.2' fill='%23C24A6B'/%3E%3C/svg%3E");
+}
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background-color: #fff5f8;
+    background-image: var(--bear), var(--bear), linear-gradient(160deg, #fff5f8, #fbdfe9);
+    background-size: 120px 120px, 120px 120px, cover;
+    background-position: 0 0, 60px 60px, 0 0;
+    background-repeat: repeat, repeat, no-repeat;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    color: var(--ink);     
+    padding: 44px 16px;;
+  }
+  .script { font-family: 'Great Vibes', 'Monotype Corsiva', 'Brush Script MT', cursive; color: var(--pink); font-weight: 40;}
+  .from .parents { font-family: 'Great Vibes', 'Monotype Corsiva', cursive; color: var(--pink); font-size: 34px; display: block; }
+
+  /* Envelope */
+  #envelope { text-align: center; cursor: pointer; }
+  .env {
+    width: min(300px, 80vw); height: 200px; margin: 0 auto 18px; background: var(--pink);
+    border-radius: 8px; position: relative; box-shadow: 0 10px 30px rgba(230,99,134,.35);
+    animation: bob 2s ease-in-out infinite;
+  }
+  .env::before { content: ""; position: absolute; inset: 0; border-radius: 8px;
+    background: linear-gradient(to bottom right, transparent 49.5%, rgba(255,255,255,.18) 50%) , linear-gradient(to bottom left, transparent 49.5%, rgba(255,255,255,.18) 50%); }
+  .flap { position: absolute; top: 0; left: 0; width: 100%; height: 55%;
+    background: var(--pink-dark); clip-path: polygon(0 0, 100% 0, 50% 100%); border-radius: 8px 8px 0 0; }
+  .seal { position: absolute; top: 44%; left: 50%; transform: translate(-50%,-50%);
+    width: 46px; height: 46px; border-radius: 50%; background: #e8c872; color: #fff;
+    display: flex; align-items: center; justify-content: center; font-size: 22px; box-shadow: 0 2px 6px rgba(0,0,0,.25); }
+  .tap { font-size: 22px; letter-spacing: .5px; display: table; margin: 6px auto;
+         background: rgba(255,255,255,.88); padding: 6px 18px; border-radius: 18px; }
+  @keyframes bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-6px) } }
+
+  /* Card */
+  #card { display: none; position: relative; width: min(460px, 100%); background: rgba(255,255,255,.94);
+    border-radius: 14px; padding: 34px 28px; text-align: center;
+    box-shadow: 0 14px 40px rgba(230,99,134,.22); border: 1px solid var(--line);
+    outline: 2px dashed var(--line); outline-offset: -10px;
+    animation: rise .8s ease both; }
+  #card::before, #card::after {
+    content: ""; position: absolute; width: 78px; height: 78px;
+    background: var(--bear2) center / contain no-repeat; pointer-events: none;
+  }
+  #card::before { top: -24px; left: -12px; transform: rotate(-12deg); }
+  #card::after  { bottom: -24px; right: -12px; transform: rotate(10deg) scaleX(-1); }
+  @keyframes rise { from { opacity: 0; transform: translateY(24px) } to { opacity: 1; transform: none } }
+  .cross { font-size: 30px; color: var(--pink); margin-bottom: 6px; }
+  .pre { font-size: 19px; font-style: italic; margin: 0; }
+  .name { font-size: 30px; line-height: 1.1; margin: 4px 0 18px; }
+  .greet { text-align: left; font-family: 'Dancing Script', cursive; font-size: 21px; line-height: 1.5; margin: 0 0 6px; }
+  .block { background: var(--soft); border-radius: 10px; padding: 14px 12px; margin: 14px 0; }
+  .block h3 { margin: 0 0 4px; font-size: 20px; letter-spacing: 1px; text-transform: uppercase; color: var(--pink-dark); }
+  .block p { margin: 2px 0; font-family: 'Dancing Script', cursive; font-size: 20px; }
+  .small { font-family: 'Dancing Script', cursive; font-size: 20px; font-style: normal; margin: 10px 0; }
+  .from { margin-top: 18px; font-family: 'Dancing Script', cursive; font-size: 20px; }
+  .from .script { font-size: 20px; display: block; }
+  .btn { display: inline-block; margin-top: 8px; padding: 9px 16px; border-radius: 22px; background: var(--pink);
+    color: #fff; text-decoration: none; font-size: 17px; }
+.photo {
+  width: 160px; height: 160px; object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--line);
+  box-shadow: 0 6px 18px rgba(230,99,134,.3);
+  margin: 6px auto 12px; display: block;
+}
+</style>
+</head>
+<body>
+
+<div id="envelope" onclick="openInvite()">
+  <div class="env"><div class="flap"></div><div class="seal">✝</div></div>
+  <div class="tap script" style="font-size:30px">You have an invitation</div>
+  <div class="tap">Hi, I'm Amari. I'm so excited to invite you 🧸💗</div>
+</div>
+
+<div id="card"></div>
+
+<script>
+/* ============ I-EDIT LANG ITO ============
+   Optional ang mga linya sa ibaba ng receptionPlace. Puwedeng iwan na "" o burahin. */
+const D = {
+  photo: "AMARI PHOTOS/amari.jpg",
+  childName:   "Amari Yssabelle Saspa",
+  parents:     "Melessa & Kurt",
+  greeting:    "Dear Family and Friends",      // e.g. "Dear Tita Linda"
+  date:        "Sunday, December 20, 2026",
+  time:        "10:00 AM",
+  church:      "San Lorenzo Ruiz Parish, TayTay, Rizal.",
+  receptionTime:  "12:00 NN",
+  receptionPlace: "Saspa Resident",  
+  dressCode:   "Light or pastel colors",       
+  note:        "",                             
+  rsvpName:    "",                              
+  rsvpPhone:   "",                             
+  rsvpBy:      "",                             
+  mapLink:     ""                              
+};
+/* ========================================= */
+
+function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+function rsvpHtml(){
+  if (!D.rsvpName && !D.rsvpPhone && !D.rsvpBy) return "";
+  const by    = D.rsvpBy    ? ` by <b>${esc(D.rsvpBy)}</b>` : "";
+  const who   = D.rsvpName  ? ` to ${esc(D.rsvpName)}` : "";
+  const phone = D.rsvpPhone
+    ? `<br><a href="tel:${esc(String(D.rsvpPhone).replace(/\s/g,''))}" style="color:inherit">${esc(D.rsvpPhone)}</a>` : "";
+  return `<p class="small">Kindly RSVP${by}${who}${phone}</p>`;
+}
+
+function openInvite(){
+  document.getElementById('envelope').style.display = 'none';
+  const c = document.getElementById('card');
+  c.innerHTML = `
+  
+    <div class="cross">✝</div>
+    ${D.photo ? `<img class="photo" src="${esc(D.photo)}" alt="${esc(D.childName)}">` : ""}
+    <p class="pre">You are invited to the</p>
+    <div class="script" style="font-size:30px">Christening of</div>
+    <div class="name script">${esc(D.childName)}</div>
+
+    <p class="greet">${esc(D.greeting)},<br>
+    With grateful hearts, we invite you to celebrate the christening of our little one.
+    Your presence would mean so much to us as we welcome our child into the faith.</p>
+
+    <div class="block">
+      <h3>Ceremony</h3>
+      <p>${esc(D.date)}, ${esc(D.time)}</p>
+      <p>${esc(D.church)}</p>
+    </div>
+
+    <div class="block">
+      <h3>Reception</h3>
+      <p>${esc(D.receptionTime)}</p>
+      <p>${esc(D.receptionPlace)}</p>
+      ${D.mapLink ? `<a class="btn" href="${esc(D.mapLink)}" target="_blank" rel="noopener">View Map</a>` : ""}
+    </div>
+
+    ${D.dressCode ? `<p class="small">Dress code: ${esc(D.dressCode)}</p>` : ""}
+    ${D.note ? `<p class="small">${esc(D.note)}</p>` : ""}
+    ${rsvpHtml()}
+
+    <div class="from">With love and thanks,<span class="parents">${esc(D.parents)}</span></div>
+  `;
+  c.style.display = 'block';
+}
+</script>
+</body>
+</html>
